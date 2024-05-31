@@ -1,0 +1,2 @@
+![image](https://github.com/Estuardo2281/Proyecto-3-progra/assets/171309804/4641dfa5-7269-4417-88e1-28b892c34464)
+La función cargar Desde Archivo en la clase Árbol proporciona un mecanismo para leer datos de un archivo y cargarlos en un árbol binario. Esto es útil para inicializar el árbol con un conjunto de datos predefinido, permitiendo que las palabras y sus traducciones sean insertadas de manera organizada. La función asegura que el archivo se maneje correctamente, verificando la apertura del archivo y cerrándolo al final del proceso.
