@@ -1,0 +1,3 @@
+![image](https://github.com/Estuardo2281/Proyecto-3-progra/assets/171309804/c998c9df-224d-40ce-8cda-086420544f04)
+
+Este fragmento de código implementa una función llamada min Valor Nodo que encuentra y devuelve el nodo con el valor mínimo en un subárbol dado. El código opera iterativamente utilizando un bucle while este código asume que la estructura Nodo tiene un campo izquierdo que apunta al hijo izquierdo del nodo. Además, supone que cuando actual->izquierda es nulo, se ha llegado al nodo con el valor mínimo en el subárbol.
