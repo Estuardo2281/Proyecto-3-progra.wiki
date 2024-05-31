@@ -1,0 +1,2 @@
+![image](https://github.com/Estuardo2281/Proyecto-3-progra/assets/171309804/552507bd-cc37-4187-b648-87d45040aea2)
+La función guardaren Archivo en la clase Árbol proporciona un mecanismo para guardar los datos de un árbol binario de búsqueda en un archivo. Al utilizar una función auxiliar para realizar el recorrido y escritura de los nodos, la función principal se mantiene limpia y fácil de entender. Esta estructura.
