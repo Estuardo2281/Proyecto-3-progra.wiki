@@ -1,0 +1,2 @@
+![image](https://github.com/Estuardo2281/Proyecto-3-progra/assets/171309804/4d10ccb5-1108-4e9c-a036-dd6a6226ff55)
+El propósito de esta función es encapsular la creación de un nuevo nodo del árbol binario, inicializando todos sus miembros con los valores proporcionados y asegurando que los punteros a los hijos se establezcan correctamente a nullptr. Esto ayuda a mantener el código más limpio y modular, evitando la repetición de la lógica de creación de nodos en diferentes partes del programa.
